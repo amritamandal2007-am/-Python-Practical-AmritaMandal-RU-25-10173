@@ -6,17 +6,17 @@ Course: B.Tech – CSE (AI)
 
 Questions Attempted
 
-Unit	  |  Question 1	                                      |  Question 2
+Unit	  |  Question 1	                                          |  Question 2
 
-Unit 1	|Q1 – Menu-Driven Number Theory & Pattern Suite	    |  Q2 – Text Forensics & Password Policy Auditor
+Unit 1	|Q1 – Menu-Driven Number Theory & Pattern Suite	        |  Q2 – Text Forensics & Password Policy Auditor
 
-Unit 2	|Q1 – Modular Retail Inventory & Billing System	    |  Q2 – Functional Data Pipeline & Recursive Toolkit
+Unit 2	|Q1 – Modular Retail Inventory & Billing System	        |  Q2 – Functional Data Pipeline & Recursive Toolkit
 
-Unit 3	|Q1 – Multi-Account Banking Application	            |  Q2 – University Employee & Payroll System
+Unit 3	|Q1 – Multi-Account Banking Application	                |  Q2 – University Employee & Payroll System
 
-Unit 4	|Q1 – Multi-File Log Analyzer & Report Generator	  |  Q2 – Structured Data ETL Pipeline (CSV → JSON & XML)
+Unit 4	|Q1 – Multi-File Log Analyzer & Report Generator	      |  Q2 – Structured Data ETL Pipeline (CSV → JSON & XML)
 
-Unit 5	|Q1 – End-to-End Sales Data Cleaning & Aggregation	|  Q2 – Multi-Chart Student Performance Report
+Unit 5	|Q1 – End-to-End Sales Data Cleaning & Aggregation	    |  Q2 – Multi-Chart Student Performance Report
 
 Folder Structure
 
