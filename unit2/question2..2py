@@ -1,0 +1,144 @@
+# Functional Data Pipeline & Recursive Toolkit
+total_operations = 0
+
+# (A) Recursive Functions
+
+def fibonacci(n):
+    if n <= 1:
+        return n
+    return fibonacci(n-1) + fibonacci(n-2)
+
+
+def factorial(n):
+    if n <= 1:
+        return 1
+    return n * factorial(n-1)
+
+
+def list_sum(arr):
+    if not arr:
+        return 0
+    return arr[0] + list_sum(arr[1:])
+
+
+def binary_search(arr, low, high, key):
+    if low > high:
+        return -1
+
+    mid = (low + high) // 2
+
+    if arr[mid] == key:
+        return mid
+    elif key < arr[mid]:
+        return binary_search(arr, low, mid-1, key)
+    else:
+        return binary_search(arr, mid+1, high, key)
+
+
+# (B) Function Arguments and Scope
+
+def greet(name="User"):
+    print("Hello", name)
+
+
+def student(name, age):
+    print("Name:", name)
+    print("Age:", age)
+
+
+def operation():
+    global total_operations
+    local_count = 1
+    total_operations += local_count
+    print("Local count:", local_count)
+    print("Total operations:", total_operations)
+
+
+# (C) Data Transformation
+
+def transform(numbers):
+    clean = list(filter(lambda x: x >= 0, numbers))
+    even = list(filter(lambda x: x % 2 == 0, clean))
+    discounted = list(map(lambda x: x * 0.9, even))
+    squared = list(map(lambda x: x ** 2, even))
+
+    print("Cleaned:", clean)
+    print("Even:", even)
+    print("Discounted:", discounted)
+    print("Squared:", squared)
+
+
+# Main Menu
+
+while True:
+    print("\n===== PYTHON UTILITY =====")
+    print("1. Fibonacci")
+    print("2. Factorial")
+    print("3. Recursive List Sum")
+    print("4. Binary Search")
+    print("5. Default Arguments")
+    print("6. Keyword Arguments")
+    print("7. Local and Global Scope")
+    print("8. Data Transformation")
+    print("9. Exit")
+
+    try:
+        choice = int(input("Enter choice: "))
+    except ValueError:
+        print("Invalid choice!")
+        continue
+
+    if choice == 1:
+        n = int(input("Enter number of terms: "))
+        if n < 0:
+            print("Enter a non-negative number")
+            continue
+        for i in range(n):
+            print(fibonacci(i), end=" ")
+        print()
+
+    elif choice == 2:
+        n = int(input("Enter number: "))
+        if n < 0:
+            print("Negative factorial not possible")
+        else:
+            print("Factorial:", factorial(n))
+
+    elif choice == 3:
+        arr = list(map(int, input("Enter list: ").split()))
+        print("Sum:", list_sum(arr))
+
+    elif choice == 4:
+        arr = list(map(int, input("Enter sorted list: ").split()))
+        key = int(input("Enter search element: "))
+        result = binary_search(arr, 0, len(arr)-1, key)
+        if result == -1:
+            print("Not found")
+        else:
+            print("Found at index:", result)
+
+    elif choice == 5:
+        name = input("Enter name: ")
+        if name:
+            greet(name)
+        else:
+            greet()
+
+    elif choice == 6:
+        name = input("Enter student name: ")
+        age = int(input("Enter age: "))
+        student(age=age, name=name)
+
+    elif choice == 7:
+        operation()
+
+    elif choice == 8:
+        numbers = list(map(int, input("Enter numbers: ").split()))
+        transform(numbers)
+
+    elif choice == 9:
+        print("Exiting program...")
+        break
+
+    else:
+        print("Invalid choice!")
